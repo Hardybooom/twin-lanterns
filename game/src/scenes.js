@@ -465,7 +465,7 @@ export const LEVELS = [
     id: 'market', name: 'Market Street', tagline: 'Lanterns, fruit and one sneaky cat', time: 170, draw: drawMarket,
     diffs: [
       { id: 'sign', x: 199, y: 172, r: 40, label: 'the sign shows a moon now' },
-      { id: 'awning', x: 178, y: 348, r: 62, label: 'the awning changed colour' },
+      { id: 'awning', x: 178, y: 348, r: 110, label: 'the awning changed colour' },
       { id: 'lantern', x: 492, y: 130, r: 36, label: 'a lantern is missing' },
       { id: 'window', x: 522, y: 247, r: 36, label: 'a window went dark' },
       { id: 'barrels', x: 726, y: 482, r: 44, label: 'a barrel is gone' },
@@ -477,7 +477,7 @@ export const LEVELS = [
     diffs: [
       { id: 'owl', x: 640, y: 156, r: 34, label: 'the owl fell asleep' },
       { id: 'fireflies', x: 360, y: 252, r: 44, label: 'more fireflies gathered' },
-      { id: 'tent', x: 260, y: 448, r: 62, label: 'the tent changed colour' },
+      { id: 'tent', x: 260, y: 448, r: 92, label: 'the tent changed colour' },
       { id: 'apples', x: 701, y: 296, r: 44, label: 'two apples are gone' },
       { id: 'mushrooms', x: 122, y: 524, r: 36, label: 'a mushroom is missing' },
       { id: 'backpack', x: 565, y: 516, r: 36, label: 'the backpack vanished' },
@@ -490,7 +490,7 @@ export const LEVELS = [
       { id: 'comet', x: 456, y: 66, r: 44, label: 'the comet vanished' },
       { id: 'ring', x: 522, y: 152, r: 46, label: 'the planet lost its ring' },
       { id: 'moon', x: 652, y: 108, r: 44, label: 'the moon turned crescent' },
-      { id: 'telescope', x: 205, y: 306, r: 48, label: 'the telescope swung round' },
+      { id: 'telescope', x: 205, y: 306, r: 80, label: 'the telescope swung round' },
       { id: 'window', x: 257, y: 421, r: 32, label: 'a window went dark' },
       { id: 'fin', x: 692, y: 516, r: 40, label: 'the rocket fins changed colour' },
     ],
@@ -500,7 +500,7 @@ export const LEVELS = [
     diffs: [
       { id: 'sun', x: 400, y: 157, r: 58, label: 'the sun sank lower' },
       { id: 'flag', x: 534, y: 282, r: 36, label: 'the dune flag is gone' },
-      { id: 'fronds', x: 168, y: 238, r: 62, label: 'the palm lost two fronds' },
+      { id: 'fronds', x: 168, y: 238, r: 90, label: 'the palm lost two fronds' },
       { id: 'saddle', x: 626, y: 428, r: 44, label: 'the saddle changed colour' },
       { id: 'reflection', x: 400, y: 505, r: 52, label: 'the sun reflection is gone' },
       { id: 'pots', x: 246, y: 502, r: 36, label: 'a clay pot is missing' },
